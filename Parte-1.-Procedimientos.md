@@ -1,5 +1,5 @@
 # 1.1 Topología
-En el trabajo realizado montamos una topología de red LAN usando únicamente la parte física del programa Cisco Packet Tracer.
+En el trabajo realizado montamos una topología de red LAN usando únicamente la topología física del programa Cisco Packet Tracer.
 
 ![Topología](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Topolog%C3%ADa.PNG?raw=true)
 
@@ -8,6 +8,10 @@ Conformado por:
  * Tres (3) Switch Cisco serie 2960.
  * Seis (6) PC.
 
+Además, para su funcionamiento efectuamos uso de tres (3) Racks y tres (3) Patch Panels, utilizados en la sección de "Physical" del programa.
+
+![Physical](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Physical.PNG?raw=true)
+
 # 1.2 Configuración
 ## 1.2.1 Configuración de Interfaces
 Configuramos todos las interfaces de red antes mencionadas; por parte de los PC les pusimos IP personalizadas, mascara de subred y un default gateway; mientras que a los Switch solo les agregamos la configuración básica, nombre de host, contraseñas para al iniciar sesión y en para pasar a los privilegios de `enable`; y por ultimo el Router, le agregamos la misma configuración que tuvo los Switch, pero en adición con IP para la interfaz Loodback0 y FastEthernet0/1 y una misma mascara de subred.
@@ -15,3 +19,10 @@ Configuramos todos las interfaces de red antes mencionadas; por parte de los PC 
 ![Configuración](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Configuraci%C3%B3n.PNG?raw=true)
 
 ## 1.2.2 Verificación
+Para comprobar que la configuración de los computadores fue exitosa, utilizamos la opción del `Desktop` al dar click en uno de los equipos.
+
+![PC2Prueba](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/PC2Prueba.PNG?raw=true)
+
+En el programa de `Command Prompt`, es como el cmd de los equipo Cisco. Aquí utilizamos comandos de red como: `ping` e `ipconfig`.
+
+![PC2Prueba2](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/PC2Prueba2.PNG?raw=true)
