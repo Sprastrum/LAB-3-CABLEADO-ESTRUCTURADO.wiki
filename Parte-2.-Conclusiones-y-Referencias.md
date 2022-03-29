@@ -1,0 +1,5 @@
+# 2.1 Conclusiones
+Podemos concluir que el tema desarrollado fue de gran utilidad para nuestro aprendizaje del curso. Además, de ser un parte muy importante en Redes y Comunicaciones, siendo un conocimiento recalcable, y a tenerlo presente al hacer configuraciones de los diferentes elementos de red, las reglas para la buena implementación del cableado estructurado y como Cisco Packet Tracer nos ayuda con una idea virtual de como sería la red. Sin olvidar los conceptos usados o vistos anteriormente, como pueden ser las redes LAN o las aplicaciones de los comandos de red.
+
+# 2.2 Referencias
+* <div class="csl-entry">[1]. Chachati Ramirez Miguel, Fuentes Romero Andrés, &#38; Santos Bernal David. (2022, March 12). <i>Pages · Sprastrum/LAB-2-COMANDOS-DE-RED Wiki</i>. https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/wiki</div>
