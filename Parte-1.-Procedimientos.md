@@ -18,7 +18,7 @@ Configuramos todos las interfaces de red antes mencionadas; por parte de los PC 
 
 ![Configuración](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Configuraci%C3%B3n.PNG?raw=true)
 
-## 1.2.2 Verificación
+## 1.2.2 Verificación PC
 Para comprobar que la configuración de los computadores fue exitosa, utilizamos la opción del `Desktop` al dar click en uno de los equipos.
 
 ![PC2Prueba](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/PC2Prueba.PNG?raw=true)
@@ -26,3 +26,9 @@ Para comprobar que la configuración de los computadores fue exitosa, utilizamos
 En el programa de `Command Prompt`, es como el cmd de los equipo Cisco. Aquí utilizamos comandos de red como: `ping` e `ipconfig`.
 
 ![PC2Prueba2](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/PC2Prueba2.PNG?raw=true)
+![PC2Prueba3](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/PC2Prueba3.PNG?raw=true)
+
+Como podemos ver, los `pings` funcionan correctamente, no pierden mensajes al enviarse, además, con el `ipconfig` apreciamos que el PC2 tiene la IP correspondiente.
+
+## 1.2.3 Verificación Router
+Para conocer si funciono la configuración que hicimos, entramos al Router con los privilegios más bajos.
