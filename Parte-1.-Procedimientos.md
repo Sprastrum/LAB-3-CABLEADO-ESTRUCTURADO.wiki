@@ -46,4 +46,27 @@ Pero, también para las pruebas probamos el `ping` con el default-gateway.
 
 ![Conectividad](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Conectividad.PNG?raw=true)
 
-Nos damos cuenta que hay conexión entre el PC1 y el default-gateway, ya que la IP 10.6.15.1 pertenece a la red y además pertenece al Router, si vemos las pruebas, nos damos cuenta que al hacer el `ping` el mensaje se va al Router y regresa al PC (1.3.2).
+Nos damos cuenta que hay conexión entre el PC1 y el default-gateway, ya que la IP 10.6.15.1 pertenece a la red y además pertenece al Router (1.3.2).
+
+## 1.3.2 Tráfico
+### PC a Default Gateway
+Para analizar el trafico mandamos `ping` desde los PC1 al default-gateway y a otro PC de la red, entramos a la vista en tiempo real y vemos el recorrido que hace el mensaje. Al hacer esta prueba con el default-gateway nos muestra esto.
+
+![Tráfico](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Tr%C3%A1fico.PNG?raw=true)
+
+Si lo examinamos, vemos como el mensaje sale inicialmente del PC1, pasa del Patch Panel B al Switch 1, luego de la Interconexión 1 a la 2, para después llegar al Switch 2 y directamente al Router, lo demás es el mismo recorrido pero a la inversa.
+
+![ExplicaciónTrafico](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Explicaci%C3%B3nTrafico.PNG?raw=true)
+
+En la siguiente imagen lo ilustramos con la topología, siendo el azul el origen, rojo el destino y las flechas los pasos que da (Hay que tener en cuenta que en esta vista no se muestra los Patch Panels).
+
+### PC a PC
+Hacemos el mismo procedimiento del apartado anterior, usamos `ping`, pero esta vez en la IP de otro PC de la red.
+
+![Trafico2](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Tr%C3%A1fico2.PNG?raw=true)
+
+En este caso los pasos que hace el mensaje son muchos más, ya que el destino esta más lejos, igualmente se puede observar como el mensaje sale del PC1, pasa por el Patch Panel B al Switch 1, del Patch Panel de Interconexión 1 al 2, de este ultimo al Switch 2 y seguidamente otra vez al Patch Panel de Interconexión 2 al 3, luego al Switch 3, donde este pasa a otra vez al Patch Panel de Interconexión 1 desde el 3, y por ultimo llega otra vez al Patch Panel B y enseguida al PC5.
+
+![Explicacióntrafico](https://github.com/Sprastrum/LAB-3-CABLEADO-ESTRUCTURADO/blob/master/Imagenes/Explicaci%C3%B3nTrafico2.PNG?raw=true)
+
+En la imagen se ve el viaje del mensaje `ping` del PC1 al PC5 (Ignorando los Patch Panels).
