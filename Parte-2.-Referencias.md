@@ -1,0 +1,1 @@
+* <div class="csl-entry">[1]. Chachati Ramirez Miguel, Fuentes Romero Andrés, &#38; Santos Bernal David. (2022, March 12). <i>Pages · Sprastrum/LAB-2-COMANDOS-DE-RED Wiki</i>. https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/wiki</div>
