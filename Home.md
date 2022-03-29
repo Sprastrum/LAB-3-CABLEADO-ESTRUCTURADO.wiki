@@ -1,1 +1,0 @@
-Welcome to the LAB-3-CABLEADO-ESTRUCTURADO wiki!
